@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+title: "dubrovnik-cable-tension-vision"
+type: software
+authors:
+  - family-names: "Jana"
+    given-names: "Debasish"
+  - family-names: "Nagarajaiah"
+    given-names: "Satish"
+license: MIT
+repository-code: "https://github.com/djdebasish93/dubrovnik-cable-tension-vision"
+preferred-citation:
+  type: article
+  title: "Computer vision-based real-time cable tension estimation in Dubrovnik cable-stayed bridge using moving handheld video camera"
+  authors:
+    - family-names: "Jana"
+      given-names: "Debasish"
+    - family-names: "Nagarajaiah"
+      given-names: "Satish"
+  journal: "Structural Control and Health Monitoring"
+  volume: "28"
+  issue: "5"
+  start: "e2713"
+  year: 2021
+  doi: "10.1002/stc.2713"
